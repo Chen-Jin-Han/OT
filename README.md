@@ -1,7 +1,7 @@
 # Deep Learning Lecture Notes in Chinese
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
-[![PDF Notes](https://img.shields.io/badge/PDF%20notes-1022-blue.svg)](https://github.com/Chen-Jin-Han/Deep-Learning-Lecture-Notes-ZH)
+[![PDF Notes](https://img.shields.io/badge/PDF%20notes-1023-blue.svg)](https://github.com/Chen-Jin-Han/Deep-Learning-Lecture-Notes-ZH)
 [![Language](https://img.shields.io/badge/language-Chinese-red.svg)](README.md)
 [![Status](https://img.shields.io/badge/status-active%20development-brightgreen.svg)](https://github.com/Chen-Jin-Han/Deep-Learning-Lecture-Notes-ZH/commits/main)
 [![Last Commit](https://img.shields.io/github/last-commit/Chen-Jin-Han/Deep-Learning-Lecture-Notes-ZH?color=orange)](https://github.com/Chen-Jin-Han/Deep-Learning-Lecture-Notes-ZH/commits/main)
@@ -19,10 +19,10 @@
 
 ## 当前状态
 
-- 已整理第 1 课至第 37 课及第 39 课至第 68 课的中文讲义
+- 已整理第 1 课至第 37 课及第 39 课至第 69 课的中文讲义
 - 已收录 DeepSeek、Qwen、VisualGLM 及 MiniMax 系列讲义与相关参考论文
 - 已将课程讲义、参考论文及历史版本归入对应主题
-- 当前共收录 1022 份 PDF
+- 当前共收录 1023 份 PDF
 - 历史版本保存在对应知识点目录中，不设置独立的全局归档目录
 
 已整理 [77 篇参考论文](参考论文索引.md)，索引列出对应讲义、仓库 PDF 和原始链接。
@@ -31,7 +31,7 @@
 
 | 一级领域 | 主要内容 | 对应课次 |
 | :---: | :---: | :---: |
-| 数学基础 | 深度学习所需的数学工具 | 3、4、21、22、25、26、27、41、46、47、49—56、64—68 |
+| 数学基础 | 深度学习所需的数学工具 | 3、4、21、22、25、26、27、41、46、47、49—56、64—69 |
 | 学习理论 | 学习能力与泛化的理论基础 | 2、8、61 |
 | 模型训练 | 模型训练与[参数高效微调](03_模型训练/06_参数高效微调/01_LoRA) | 1、5、10、15、18、19 |
 | 神经网络架构 | 常用网络结构与核心组件 | 20、35、36、42、63 |
@@ -111,6 +111,7 @@
 | 66 | 最优化原理第九课 | 线性规划、标准型、基矩阵、基本可行解与单纯形法 | 中文讲义 |
 | 67 | 最优化原理第十课 | 单纯形法、判别数、最小比值规则、退化与二阶段法 | 中文讲义 |
 | 68 | 组合数学第一章 | 排列组合与基本计数 | 中文讲义 |
+| 69 | 组合数学第二章 | 鸽笼原理与 Ramsey 定理 | 中文讲义 |
 
 ## 推荐学习路径
 
@@ -118,7 +119,7 @@
 
 适合第一次系统学习深度学习的读者：
 
-1. 数学基础：第 3、4、21、22、25、26、27、41、46、47、49—56、64—68 课
+1. 数学基础：第 3、4、21、22、25、26、27、41、46、47、49—56、64—69 课
 2. 学习理论：第 2、8、61 课
 3. 模型训练：第 1、5、15、18、19 课
 4. 通用架构：第 20、35、36、42、63 课
